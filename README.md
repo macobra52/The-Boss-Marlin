@@ -6,7 +6,7 @@ This is a hack of The Blue Marlin (NES) designed to bring a rather obscure Easte
 
 From there, it is up to RNG, since not only do you have to hook a Blue Marlin specifically, but there is an additional dice roll to determine whether you hooked the Boss Marlin. Combined, the total chance of this occurring is approximately **3%**
 
-Unfortunately, assuming you happen to come across this Boss Marlin by chance in the vanilla game and are successful at reeling it in and keeping it, however, the game will freeze when you attempt to weigh it in.
+Unfortunately in the vanilla game however, assuming you happen to come across this Boss Marlin by chance and are successful at reeling it in and keeping it, the game will freeze when you attempt to weigh it in.
 
 # What this patch does
 - Fixes the freeze associated with weighing in the Boss Marlin
